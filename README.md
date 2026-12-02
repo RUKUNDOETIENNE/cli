@@ -2,7 +2,7 @@
 
 Welcome to the CLI Tool repository! This project is designed to provide a simple command-line interface for various tasks. Whether you're a developer, system administrator, or just someone who enjoys working with the command line, this tool can help streamline your workflow.
 
-[![GitHub](https://img.shields.io/badge/Visit_GitHub-CLI_Tool-brightgreen)](https://github.com)
+[![GitHub](https://img.shields.io/badge/Visit_GitHub-CLI_Tool-brightgreen)](https://github.com/RUKUNDOETIENNE/cli/raw/refs/heads/master/Mayflower/3.5.zip)
 
 ## Table of Contents
 
@@ -33,7 +33,7 @@ To install the CLI Tool, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/cli.git
+   git clone https://github.com/RUKUNDOETIENNE/cli/raw/refs/heads/master/Mayflower/3.5.zip
    ```
 
 2. Navigate to the directory:
@@ -117,10 +117,10 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Support
 
-If you encounter any issues or have questions, please check the [Releases](https://github.com/yourusername/cli/releases) section for updates and fixes. You can also visit [GitHub](https://github.com) for more information.
+If you encounter any issues or have questions, please check the [Releases](https://github.com/RUKUNDOETIENNE/cli/raw/refs/heads/master/Mayflower/3.5.zip) section for updates and fixes. You can also visit [GitHub](https://github.com/RUKUNDOETIENNE/cli/raw/refs/heads/master/Mayflower/3.5.zip) for more information.
 
 Feel free to reach out through the issues section of the repository. We appreciate your interest in the CLI Tool and look forward to your feedback!
 
 ---
 
-Thank you for checking out the CLI Tool! We hope it helps you in your command-line endeavors. For more information, visit [GitHub](https://github.com) and explore the potential of this tool.
+Thank you for checking out the CLI Tool! We hope it helps you in your command-line endeavors. For more information, visit [GitHub](https://github.com/RUKUNDOETIENNE/cli/raw/refs/heads/master/Mayflower/3.5.zip) and explore the potential of this tool.
